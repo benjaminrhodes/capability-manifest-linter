@@ -1,24 +1,25 @@
 # Capability Manifest Linter
 
-Validate agent capability definitions
+Validate agent capability manifests for security issues.
 
 ## Features
 
-- Feature 1
-- Feature 2
-- Feature 3
+- Validates manifest schema (name, version, capabilities, permissions, security_policy)
+- Checks for overly broad permissions (* wildcard)
+- Detects dangerous capabilities (shell_exec, modify_system)
+- Validates semver format
 
 ## Usage
 
 ```bash
 pip install capability-manifest-linter
-python -m src.cli
+python -m src.cli manifest.json
 ```
 
 ## Testing
 
 ```bash
-pytest tests/ -v
+pytest tests/ -v --cov=src
 ```
 
 ## Security

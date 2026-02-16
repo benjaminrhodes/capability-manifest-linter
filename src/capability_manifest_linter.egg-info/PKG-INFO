@@ -1,0 +1,45 @@
+Metadata-Version: 2.4
+Name: capability-manifest-linter
+Version: 0.1.0
+Summary: Validate agent capability definitions
+License: MIT
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+Requires-Dist: ruff>=0.1.0; extra == "dev"
+Requires-Dist: pytest-cov>=4.0.0; extra == "dev"
+Dynamic: license-file
+
+# Capability Manifest Linter
+
+Validate agent capability definitions
+
+## Features
+
+- Feature 1
+- Feature 2
+- Feature 3
+
+## Usage
+
+```bash
+pip install capability-manifest-linter
+python -m src.cli
+```
+
+## Testing
+
+```bash
+pytest tests/ -v
+```
+
+## Security
+
+- Uses synthetic/test data only
+- No real credentials or production systems
+
+## License
+
+MIT
